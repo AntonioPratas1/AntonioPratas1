@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm António Pratas 👋
 
-<!--
-**AntonioPratas1/AntonioPratas1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student at Niagara University
 
-Here are some ideas to get you started:
+💻 Interested in Software Development, Python, and Problem Solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⚽ NCAA Division I Student-Athlete and USL2 Soccer Player
+
+## Technical Skills
+
+* Python
+* Object-Oriented Programming (OOP)
+* Data Structures & Algorithms
+* Pandas
+* Debugging & Problem Solving
+
+## Current Project
+
+### Competitive Match Integrity Analyzer
+
+A Python application designed to analyze competitive gaming data, process player reports, and identify suspicious behavior patterns through statistical analysis.
+
+Technologies:
+
+* Python
+* Pandas
+* Streamlit
+
+## Education
+
+**Niagara University**
+
+* B.S. Computer Information Sciences
+
+## Connect With Me
+
+* LinkedIn: (https://www.linkedin.com/in/antónio-pratas-05bab423b/)
+* Email: [apintopratas@icloud.com](mailto:apintopratas@icloud.com)
